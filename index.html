@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mama's Brain — Conscious intelligence for expert workflows</title>
+<meta name="description" content="MB Solutions builds digital twins of complex professional workflows, where humans and AI systems work together. Our first product, AgentPortfolio, applies this to finance teams.">
+<meta property="og:title" content="Mama's Brain — A conscious company">
+<meta property="og:description" content="Conscious intelligence that gives experts wings, not autopilot.">
+<meta property="og:image" content="assets/logo_teal.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F4E9DF; --navy:#2D333C; --teal:#A4D5DD; --tealD:#4F8189; --ink:#16181A;
+  --muted:#6f7680; --hair:#e2d8ca;
+  --black:#0F0E14; --plasma:#FF2E9A; --purple:#8A5CFF; --white:#F6F5F8; --bmute:#8C8A99;
+  --wrap:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:var(--cream) url(assets/lattice_cream.png) repeat;background-size:600px auto;-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--tealD)}
+h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:.18s;cursor:pointer;border:none}
+.btn-teal{background:var(--tealD);color:#fff}
+.btn-teal:hover{background:#3d666e}
+.btn-ghost{border:1.5px solid var(--navy);color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:var(--cream)}
+.btn-plasma{background:var(--plasma);color:#fff}
+.btn-plasma:hover{filter:brightness(1.08)}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(244,233,223,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nav-logo img{height:26px;display:block}
+.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links a{font-size:14.5px;font-weight:500;color:var(--navy)}
+.nav-links a:hover{color:var(--tealD)}
+.nav-cta{margin-left:8px}
+.burger{display:none;font-size:26px;background:none;border:none;color:var(--navy);cursor:pointer}
+
+/* HERO */
+.hero{background:var(--navy) url(assets/lattice_navy.png) repeat;background-size:600px auto;color:var(--cream);padding:96px 0 132px;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:2}
+.hero .kicker{color:var(--teal)}
+.hero-logo{max-width:520px;width:78%;margin:26px 0 8px;display:block}
+.hero p.lead{font-size:22px;font-style:italic;color:#efe7db;max-width:640px;margin:14px 0 34px}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn-ghost{border-color:var(--teal);color:var(--teal)}
+.hero .btn-ghost:hover{background:var(--teal);color:var(--navy)}
+.arcade{position:absolute;inset:auto 0 -1px 0;width:100%;height:120px;opacity:.85;pointer-events:none;z-index:1}
+
+/* Natalia's staff motif divider (the dashed parallelogram symbols) */
+.frieze{height:132px;background:url(assets/motif_tile_inkteal.png) repeat-x center;background-size:auto 132px;opacity:.92}
+.frieze.on-navy{background-image:url(assets/motif_tile_teal.png)}
+
+/* SECTIONS */
+section{padding:88px 0}
+.sec-head{max-width:720px;margin-bottom:40px}
+.sec-head h2{font-size:38px;margin:12px 0 0}
+.lede{font-size:19px;color:#3c4148;max-width:760px;margin-top:20px}
+.pullquote{font-size:28px;font-weight:700;line-height:1.3;margin:44px 0 0;max-width:820px}
+.pullquote .a{color:var(--ink)} .pullquote .b{color:var(--tealD)}
+.hair{height:1px;background:var(--hair);border:0;margin:0}
+
+/* AGENTPORTFOLIO (plasma world) */
+.product{background:var(--black) url(assets/lattice_navy.png) repeat;background-size:600px auto;color:var(--white)}
+.product .kicker{color:var(--plasma)}
+.ap-logo{height:30px;margin-bottom:26px;opacity:.95}
+.product h2{font-size:46px}
+.product h2 .p{color:var(--plasma)}
+.product .lede{color:#c9c7d4}
+.ap-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin:44px 0 34px}
+.ap-card{border:1px solid #262433;border-radius:14px;padding:22px 22px 24px;background:linear-gradient(180deg,rgba(255,255,255,.02),transparent)}
+.ap-card h3{font-size:18px;color:#fff;margin-bottom:8px}
+.ap-card p{font-size:14.5px;color:#a6a4b3}
+.ap-rule{width:120px;height:3px;background:var(--purple);border:0;margin:6px 0 0}
+
+/* TEAM */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:26px}
+.member{text-align:center}
+.avatar{width:126px;height:150px;border-radius:63px 63px 16px 16px;object-fit:cover;margin:0 auto 16px;border:2px solid var(--tealD);display:block;box-shadow:0 6px 20px rgba(45,51,60,.12)}
+.avatar.ini{display:flex;align-items:center;justify-content:center;background:var(--navy);color:var(--teal);font-size:34px;font-weight:600}
+.member h3{font-size:19px}
+.member .role{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tealD);margin:6px 0 8px}
+.member p{font-size:13.5px;color:var(--muted)}
+
+/* NEWS */
+.news{background:#fbf6ef}
+.post{display:block;border-top:1px solid var(--hair);padding:26px 0}
+.post:hover h3{color:var(--tealD)}
+.post .meta{font-size:12.5px;color:var(--muted);margin-bottom:6px}
+.post h3{font-size:22px;margin-bottom:8px}
+.post p{color:#4a4f56;max-width:760px}
+.news-cta{margin-top:34px}
+
+/* HONEST STRIP */
+.honest{background:var(--navy) url(assets/lattice_navy.png) repeat;background-size:600px auto;color:#dfe4e0}
+.honest .wrap{max-width:820px;text-align:center}
+.honest p{font-size:18px;font-style:italic}
+
+/* CONTACT / FOOTER */
+footer{background:var(--ink) url(assets/lattice_navy.png) repeat;background-size:600px auto;color:#cfd4da;padding:70px 0 40px}
+footer h2{color:#fff;font-size:34px;margin-bottom:14px}
+footer .lead{color:#aeb4bb;max-width:620px;margin-bottom:26px}
+footer a.mail{color:var(--teal);font-weight:600}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:48px;font-size:13px;color:#8b929a;border-top:1px solid #2a2d33;padding-top:22px}
+.foot-bottom a{color:#8b929a}
+.foot-bottom a:hover{color:var(--teal)}
+
+@media(max-width:820px){
+  .nav-links{display:none}
+  .burger{display:block}
+  .team-grid{grid-template-columns:repeat(2,1fr);gap:30px}
+  .ap-grid{grid-template-columns:1fr}
+  .hero{padding:70px 0 84px}
+  h2{font-size:30px!important}
+  .product h2{font-size:34px!important}
+  .hero p.lead{font-size:19px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="nav-logo" href="#top"><img src="assets/logo_ink.png" alt="Mama's Brain"></a>
+    <div class="nav-links">
+      <a href="#what">What we do</a>
+      <a href="#product">AgentPortfolio</a>
+      <a href="#team">Team</a>
+      <a href="#news">News</a>
+      <a class="btn btn-teal nav-cta" href="#contact">Get in touch</a>
+    </div>
+    <button class="burger" onclick="document.getElementById('m').style.display=document.getElementById('m').style.display==='block'?'none':'block'">☰</button>
+  </div>
+  <div id="m" class="wrap" style="display:none;padding-bottom:16px">
+    <a href="#what" style="display:block;padding:8px 0">What we do</a>
+    <a href="#product" style="display:block;padding:8px 0">AgentPortfolio</a>
+    <a href="#team" style="display:block;padding:8px 0">Team</a>
+    <a href="#news" style="display:block;padding:8px 0">News</a>
+    <a href="#contact" style="display:block;padding:8px 0;font-weight:600;color:var(--tealD)">Get in touch</a>
+  </div>
+</nav>
+
+<header id="top" class="hero">
+  <div class="wrap">
+    <span class="kicker">A conscious company</span>
+    <img class="hero-logo" src="assets/logo_teal.png" alt="Mama's Brain">
+    <p class="lead">Conscious intelligence that gives experts wings, not autopilot.</p>
+    <div class="btns">
+      <a class="btn btn-teal" href="#product">See AgentPortfolio</a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <img class="arcade" src="assets/arcade_teal.svg" alt="" aria-hidden="true">
+</header>
+
+<section id="what">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">What we do</span>
+      <h2>Digital twins for how experts and AI decide together</h2>
+    </div>
+    <p class="lede">MB Solutions builds digital twins of complex professional workflows: structured, measurable environments where humans and AI systems work in synergy, together. We operate across sectors where AI-human integration unlocks high-growth opportunities. Our current focus is finance, helping professionals coordinate and augment their workflows with AI agents across trading, wealth management, and portfolio management.</p>
+    <p class="pullquote"><span class="a">Everybody knows they do not know.</span><br><span class="b">Nobody knows they do not know.</span></p>
+  </div>
+</section>
+
+<div class="frieze" role="presentation"></div>
+
+<section id="product" class="product">
+  <div class="wrap">
+    <img class="ap-logo" src="assets/logo_plasma.png" alt="Mama's Brain">
+    <span class="kicker">First product · A Mama's Brain product</span>
+    <h2>Agent<span class="p">Portfolio</span></h2>
+    <p class="lede">Opportunity intelligence for wealth teams. AgentPortfolio reads the market, models the uncertainty, and hands a professional a clear, auditable basis to decide and explain. It coordinates AI agents around the human, who stays in control.</p>
+    <div class="ap-grid">
+      <div class="ap-card"><h3>Reads the evidence</h3><p>Live market and news flows, separated into facts, assumptions, and missing proof.</p></div>
+      <div class="ap-card"><h3>Shows its uncertainty</h3><p>It says how confident it is and flags fragile regimes, instead of faking a confident answer.</p></div>
+      <div class="ap-card"><h3>Coordinates the agents</h3><p>Multiple reviewers generate, challenge, and refine — the scoring is never hidden in a black box.</p></div>
+      <div class="ap-card"><h3>Keeps the human deciding</h3><p>Not autonomous trading, no direct retail advice. A decision-support layer that leaves the call to a professional.</p></div>
+    </div>
+    <a class="btn btn-plasma" href="#contact">Request a walkthrough</a>
+  </div>
+</section>
+
+<section class="honest">
+  <div class="wrap">
+    <p>We are early, and honest about it. We are developing pilot cases in wealth management, private capital, portfolio analytics, and advisor-support workflows. We are not claiming validated prediction or autonomous investing — we are building the transparent, learning decision layer underneath.</p>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">The team</span>
+      <h2>Built by people who love hard problems</h2>
+    </div>
+    <div class="team-grid">
+      <div class="member">
+        <img class="avatar" src="assets/marcial.jpg" alt="Marcial Sanchis">
+        <h3>Marcial Sanchis</h3>
+        <div class="role">Technical Vision</div>
+        <p>Mathematician; builds the decision substrate. AI questioner at heart.</p>
+      </div>
+      <div class="member">
+        <img class="avatar" src="assets/francesca.jpg" alt="Francesca Larosa">
+        <h3>Francesca Larosa</h3>
+        <div class="role">Social Grip</div>
+        <p>Economist and policy leader; the market and the human side.</p>
+      </div>
+      <div class="member">
+        <div class="avatar ini">FJ</div>
+        <h3>Filip Johanson</h3>
+        <div class="role">Technical Mission</div>
+        <p>KTH master's student; carries the technical mission forward.</p>
+      </div>
+      <div class="member">
+        <img class="avatar" src="assets/natalia.jpg" alt="Natalia Quintana Barco">
+        <h3>Natalia Quintana Barco</h3>
+        <div class="role">Art &amp; Science</div>
+        <p>Artist; shapes the visual language and the art-and-science mission.</p>
+      </div>
+      <div class="member">
+        <div class="avatar ini">FD</div>
+        <h3>Francesco D'Afiero</h3>
+        <div class="role">Co-Founder</div>
+        <p>Part of the founding team.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="frieze" role="presentation"></div>
+
+<section id="news" class="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">News</span>
+      <h2>Building in the open</h2>
+    </div>
+    <a class="post" href="#contact">
+      <div class="meta">Coming soon · Stockholm</div>
+      <h3>What the agent said three days before DeepSeek</h3>
+      <p>On a run that cut off 24 January 2025, the system was only 54% confident and flagged a fragile regime — before the shock hit. A short story about a tool that is honest about what it does not know.</p>
+    </a>
+    <a class="post" href="#contact">
+      <div class="meta">Coming soon</div>
+      <h3>Why we build conscious systems, not confident ones</h3>
+      <p>Most AI races to hand you a confident answer. We build the opposite: systems that expose their uncertainty and keep a human in control.</p>
+    </a>
+    <div class="hair" style="margin-top:0"></div>
+    <a class="btn btn-ghost news-cta" href="https://www.linkedin.com/company/mamasbrain-solutions/" target="_blank" rel="noopener">Follow on LinkedIn</a>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <span class="kicker" style="color:var(--teal)">Get in touch</span>
+    <h2>Build a workflow twin with us</h2>
+    <p class="lead">If you work in wealth or advisory, or you care about AI that grows human judgment instead of replacing it, we would love to talk.</p>
+    <a class="btn btn-teal" href="mailto:sanchis@kth.se">sanchis@kth.se</a>
+    <div class="foot-bottom">
+      <span>© 2026 MB Solutions · Mama's Brain · Stockholm</span>
+      <span><a href="https://www.linkedin.com/company/mamasbrain-solutions/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:sanchis@kth.se">Email</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
