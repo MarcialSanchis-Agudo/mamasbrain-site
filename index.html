@@ -1,276 +1,290 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mama's Brain — Conscious intelligence for expert workflows</title>
-<meta name="description" content="MB Solutions builds digital twins of complex professional workflows, where humans and AI systems work together. Our first product, AgentPortfolio, applies this to finance teams.">
-<meta property="og:title" content="Mama's Brain — A conscious company">
-<meta property="og:description" content="Conscious intelligence that gives experts wings, not autopilot.">
-<meta property="og:image" content="assets/logo_teal.png">
+<title>Mama's Brain · Tools for experts, by experts</title>
+<meta name="description" content="Mama's Brain builds tools for experts, by experts: local models and native software that keep the knowledge with the people who own it. Makers of slAIdes, EasyPlotter and Tailrace.">
+<meta property="og:title" content="Mama's Brain · Sovereign AI for expert work">
+<meta property="og:description" content="Local models that stay with the people who own the knowledge, and software built natively for them. Makers of slAIdes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marcialsanchis-agudo.github.io/mamasbrain/">
+<meta property="og:image" content="https://marcialsanchis-agudo.github.io/mamasbrain/assets/mb/two-users.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#09080B">
+<link rel="icon" href="assets/mb/mama-s-brain-mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<style>
-:root{
-  --cream:#F4E9DF; --navy:#2D333C; --teal:#A4D5DD; --tealD:#4F8189; --ink:#16181A;
-  --muted:#6f7680; --hair:#e2d8ca;
-  --black:#0F0E14; --plasma:#FF2E9A; --purple:#8A5CFF; --white:#F6F5F8; --bmute:#8C8A99;
-  --wrap:1120px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:var(--cream) url(assets/lattice_cream.png) repeat;background-size:600px auto;-webkit-font-smoothing:antialiased;line-height:1.6}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
-.kicker{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--tealD)}
-h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.01em}
-.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:.18s;cursor:pointer;border:none}
-.btn-teal{background:var(--tealD);color:#fff}
-.btn-teal:hover{background:#3d666e}
-.btn-ghost{border:1.5px solid var(--navy);color:var(--navy)}
-.btn-ghost:hover{background:var(--navy);color:var(--cream)}
-.btn-plasma{background:var(--plasma);color:#fff}
-.btn-plasma:hover{filter:brightness(1.08)}
-
-/* NAV */
-nav{position:sticky;top:0;z-index:50;background:rgba(244,233,223,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
-.nav-logo img{height:26px;display:block}
-.nav-links{display:flex;gap:30px;align-items:center}
-.nav-links a{font-size:14.5px;font-weight:500;color:var(--navy)}
-.nav-links a:hover{color:var(--tealD)}
-.nav-cta{margin-left:8px}
-.burger{display:none;font-size:26px;background:none;border:none;color:var(--navy);cursor:pointer}
-
-/* HERO */
-.hero{background:var(--navy) url(assets/lattice_navy.png) repeat;background-size:600px auto;color:var(--cream);padding:96px 0 132px;position:relative;overflow:hidden}
-.hero .wrap{position:relative;z-index:2}
-.hero .kicker{color:var(--teal)}
-.hero-logo{max-width:520px;width:78%;margin:26px 0 8px;display:block}
-.hero p.lead{font-size:22px;font-style:italic;color:#efe7db;max-width:640px;margin:14px 0 34px}
-.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
-.hero .btn-ghost{border-color:var(--teal);color:var(--teal)}
-.hero .btn-ghost:hover{background:var(--teal);color:var(--navy)}
-.arcade{position:absolute;inset:auto 0 -1px 0;width:100%;height:120px;opacity:.85;pointer-events:none;z-index:1}
-
-/* Natalia's staff motif divider (the dashed parallelogram symbols) */
-.frieze{height:132px;background:url(assets/motif_tile_inkteal.png) repeat-x center;background-size:auto 132px;opacity:.92}
-.frieze.on-navy{background-image:url(assets/motif_tile_teal.png)}
-
-/* SECTIONS */
-section{padding:88px 0}
-.sec-head{max-width:720px;margin-bottom:40px}
-.sec-head h2{font-size:38px;margin:12px 0 0}
-.lede{font-size:19px;color:#3c4148;max-width:760px;margin-top:20px}
-.pullquote{font-size:28px;font-weight:700;line-height:1.3;margin:44px 0 0;max-width:820px}
-.pullquote .a{color:var(--ink)} .pullquote .b{color:var(--tealD)}
-.hair{height:1px;background:var(--hair);border:0;margin:0}
-
-/* AGENTPORTFOLIO (plasma world) */
-.product{background:var(--black) url(assets/lattice_navy.png) repeat;background-size:600px auto;color:var(--white)}
-.product .kicker{color:var(--plasma)}
-.ap-logo{height:30px;margin-bottom:26px;opacity:.95}
-.product h2{font-size:46px}
-.product h2 .p{color:var(--plasma)}
-.product .lede{color:#c9c7d4}
-.ap-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin:44px 0 34px}
-.ap-card{border:1px solid #262433;border-radius:14px;padding:22px 22px 24px;background:linear-gradient(180deg,rgba(255,255,255,.02),transparent)}
-.ap-card h3{font-size:18px;color:#fff;margin-bottom:8px}
-.ap-card p{font-size:14.5px;color:#a6a4b3}
-.ap-rule{width:120px;height:3px;background:var(--purple);border:0;margin:6px 0 0}
-
-/* TEAM */
-.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(178px,1fr));gap:26px}
-.member{text-align:center}
-.avatar{width:126px;height:150px;border-radius:63px 63px 16px 16px;object-fit:cover;margin:0 auto 16px;border:2px solid var(--tealD);display:block;box-shadow:0 6px 20px rgba(45,51,60,.12)}
-.avatar.ini{display:flex;align-items:center;justify-content:center;background:var(--navy);color:var(--teal);font-size:34px;font-weight:600}
-.member h3{font-size:19px}
-.member .role{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tealD);margin:6px 0 8px}
-.member p{font-size:13.5px;color:var(--muted)}
-
-/* NEWS */
-.news{background:#fbf6ef}
-.post{display:block;border-top:1px solid var(--hair);padding:26px 0}
-.post:hover h3{color:var(--tealD)}
-.post .meta{font-size:12.5px;color:var(--muted);margin-bottom:6px}
-.post h3{font-size:22px;margin-bottom:8px}
-.post p{color:#4a4f56;max-width:760px}
-.news-cta{margin-top:34px}
-
-/* HONEST STRIP */
-.honest{background:var(--navy) url(assets/lattice_navy.png) repeat;background-size:600px auto;color:#dfe4e0}
-.honest .wrap{max-width:820px;text-align:center}
-.honest p{font-size:18px;font-style:italic}
-
-/* CONTACT / FOOTER */
-footer{background:var(--ink) url(assets/lattice_navy.png) repeat;background-size:600px auto;color:#cfd4da;padding:70px 0 40px}
-footer h2{color:#fff;font-size:34px;margin-bottom:14px}
-footer .lead{color:#aeb4bb;max-width:620px;margin-bottom:26px}
-footer a.mail{color:var(--teal);font-weight:600}
-.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:48px;font-size:13px;color:#8b929a;border-top:1px solid #2a2d33;padding-top:22px}
-.foot-bottom a{color:#8b929a}
-.foot-bottom a:hover{color:var(--teal)}
-
-@media(max-width:820px){
-  .nav-links{display:none}
-  .burger{display:block}
-  .team-grid{grid-template-columns:repeat(2,1fr);gap:30px}
-  .ap-grid{grid-template-columns:1fr}
-  .hero{padding:70px 0 84px}
-  h2{font-size:30px!important}
-  .product h2{font-size:34px!important}
-  .hero p.lead{font-size:19px}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
-<nav>
-  <div class="wrap nav-in">
-    <a class="nav-logo" href="#top"><img src="assets/logo_ink.png" alt="Mama's Brain"></a>
-    <div class="nav-links">
-      <a href="#what">What we do</a>
-      <a href="#product">AgentPortfolio</a>
-      <a href="#team">Team</a>
-      <a href="#news">News</a>
-      <a class="btn btn-teal nav-cta" href="#contact">Get in touch</a>
-    </div>
-    <button class="burger" onclick="document.getElementById('m').style.display=document.getElementById('m').style.display==='block'?'none':'block'">☰</button>
-  </div>
-  <div id="m" class="wrap" style="display:none;padding-bottom:16px">
-    <a href="#what" style="display:block;padding:8px 0">What we do</a>
-    <a href="#product" style="display:block;padding:8px 0">AgentPortfolio</a>
-    <a href="#team" style="display:block;padding:8px 0">Team</a>
-    <a href="#news" style="display:block;padding:8px 0">News</a>
-    <a href="#contact" style="display:block;padding:8px 0;font-weight:600;color:var(--tealD)">Get in touch</a>
-  </div>
-</nav>
-
-<header id="top" class="hero">
+<header class="top">
   <div class="wrap">
-    <span class="kicker">A conscious company</span>
-    <img class="hero-logo" src="assets/logo_teal.png" alt="Mama's Brain">
-    <p class="lead">Conscious intelligence that gives experts wings, not autopilot.</p>
-    <div class="btns">
-      <a class="btn btn-teal" href="#product">See AgentPortfolio</a>
-      <a class="btn btn-ghost" href="#contact">Get in touch</a>
-    </div>
+    <a class="logo" href="#top" aria-label="Mama's Brain, back to top"><img src="assets/mb/mama-s-brain-wordmark.svg" alt="Mama's Brain" width="71" height="36"></a>
+    <nav id="nav" aria-label="Sections">
+      <a href="#thesis">Thesis</a>
+      <a href="#slaides">slAIdes</a>
+      <a href="#easyplotter">EasyPlotter</a>
+      <a href="#tailrace">Tailrace</a>
+      <a href="#news">News</a>
+      <a href="#writing">Writing</a>
+      <a href="#team">Team</a>
+      <a class="btn solid" href="https://slaides.app" target="_blank" rel="noopener">Try slAIdes</a>
+    </nav>
+    <button class="burger" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
   </div>
-  <img class="arcade" src="assets/arcade_teal.svg" alt="" aria-hidden="true">
 </header>
 
-<section id="what">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">What we do</span>
-      <h2>Digital twins for how experts and AI decide together</h2>
-    </div>
-    <p class="lede">MB Solutions builds digital twins of complex professional workflows: structured, measurable environments where humans and AI systems work in synergy, together. We operate across sectors where AI-human integration unlocks high-growth opportunities. Our current focus is finance, helping professionals coordinate and augment their workflows with AI agents across trading, wealth management, and portfolio management.</p>
-    <p class="pullquote"><span class="a">Everybody knows they do not know.</span><br><span class="b">Nobody knows they do not know.</span></p>
-  </div>
-</section>
+<main>
 
-<div class="frieze" role="presentation"></div>
-
-<section id="product" class="product">
-  <div class="wrap">
-    <img class="ap-logo" src="assets/logo_plasma.png" alt="Mama's Brain">
-    <span class="kicker">First product · A Mama's Brain product</span>
-    <h2>Agent<span class="p">Portfolio</span></h2>
-    <p class="lede">Opportunity intelligence for wealth teams. AgentPortfolio reads the market, models the uncertainty, and hands a professional a clear, auditable basis to decide and explain. It coordinates AI agents around the human, who stays in control.</p>
-    <div class="ap-grid">
-      <div class="ap-card"><h3>Reads the evidence</h3><p>Live market and news flows, separated into facts, assumptions, and missing proof.</p></div>
-      <div class="ap-card"><h3>Shows its uncertainty</h3><p>It says how confident it is and flags fragile regimes, instead of faking a confident answer.</p></div>
-      <div class="ap-card"><h3>Coordinates the agents</h3><p>Multiple reviewers generate, challenge, and refine — the scoring is never hidden in a black box.</p></div>
-      <div class="ap-card"><h3>Keeps the human deciding</h3><p>Not autonomous trading, no direct retail advice. A decision-support layer that leaves the call to a professional.</p></div>
-    </div>
-    <a class="btn btn-plasma" href="#contact">Request a walkthrough</a>
-  </div>
-</section>
-
-<section class="honest">
-  <div class="wrap">
-    <p>We are early, and honest about it. We are developing pilot cases in wealth management, private capital, portfolio analytics, and advisor-support workflows. We are not claiming validated prediction or autonomous investing — we are building the transparent, learning decision layer underneath.</p>
-  </div>
-</section>
-
-<section id="team">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">The team</span>
-      <h2>Built by people who love hard problems</h2>
-    </div>
-    <div class="team-grid">
-      <div class="member">
-        <img class="avatar" src="assets/marcial.jpg" alt="Marcial Sanchis">
-        <h3>Marcial Sanchis</h3>
-        <div class="role">Technical Vision</div>
-        <p>Mathematician; builds the decision substrate. AI questioner at heart.</p>
-      </div>
-      <div class="member">
-        <img class="avatar" src="assets/francesca.jpg" alt="Francesca Larosa">
-        <h3>Francesca Larosa</h3>
-        <div class="role">Social Grip</div>
-        <p>Economist and policy leader; the market and the human side.</p>
-      </div>
-      <div class="member">
-        <div class="avatar ini">FJ</div>
-        <h3>Filip Johanson</h3>
-        <div class="role">Technical Mission</div>
-        <p>KTH master's student; carries the technical mission forward.</p>
-      </div>
-      <div class="member">
-        <img class="avatar" src="assets/natalia.jpg" alt="Natalia Quintana Barco">
-        <h3>Natalia Quintana Barco</h3>
-        <div class="role">Art &amp; Science</div>
-        <p>Artist; shapes the visual language and the art-and-science mission.</p>
-      </div>
-      <div class="member">
-        <div class="avatar ini">FD</div>
-        <h3>Francesco D'Afiero</h3>
-        <div class="role">Co-Founder</div>
-        <p>Part of the founding team.</p>
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="label">Mama's Brain · Tools for experts, by experts</span>
+      <h1>Sovereign AI for <em class="grad">expert work.</em></h1>
+      <p class="lead">Software built by experts, for experts. AI agents do the labour through checked operations; the knowledge stays local, and the expert keeps the data, the model and the decision.</p>
+      <div class="actions">
+        <a class="btn grad-btn" href="https://slaides.app" target="_blank" rel="noopener">Try slAIdes <span class="arr">→</span></a>
+        <a class="btn" href="#thesis">Read the thesis</a>
       </div>
     </div>
-  </div>
-</section>
 
-<div class="frieze" role="presentation"></div>
-
-<section id="news" class="news">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">News</span>
-      <h2>Building in the open</h2>
+    <div class="stage" aria-label="How we build: an AI agent and an expert working in the same slAIdes session">
+      <canvas id="horizon" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div class="session" id="session">
+          <div class="session-head"><span class="label">slAIdes · MCP session</span><span>every write is a revision</span></div>
+          <div class="op" data-call="create_equation"><span class="who">Agent</span><span class="call"></span><span class="res">validated ✓</span></div>
+          <div class="op" data-call="apply_deck_changes"><span class="who">Agent</span><span class="call"></span><span class="res">rev 41 → 42</span></div>
+          <div class="op" data-call="render_slide"><span class="who">Agent</span><span class="call"></span><span class="res">looks at its work</span></div>
+          <div class="op expert-row" data-call="undo_deck_edit"><span class="who expert">Expert</span><span class="call"></span><span class="res">last word</span></div>
+        </div>
+        <div class="stage-caption">
+          <p>Our editor has two users. <em>Only one has hands.</em></p>
+          <span>The AI gets a toolbox of checked operations, not a brush.</span>
+        </div>
+      </div>
     </div>
-    <a class="post" href="#contact">
-      <div class="meta">Coming soon · Stockholm</div>
-      <h3>What the agent said three days before DeepSeek</h3>
-      <p>On a run that cut off 24 January 2025, the system was only 54% confident and flagged a fragile regime — before the shock hit. A short story about a tool that is honest about what it does not know.</p>
-    </a>
-    <a class="post" href="#contact">
-      <div class="meta">Coming soon</div>
-      <h3>Why we build conscious systems, not confident ones</h3>
-      <p>Most AI races to hand you a confident answer. We build the opposite: systems that expose their uncertainty and keep a human in control.</p>
-    </a>
-    <div class="hair" style="margin-top:0"></div>
-    <a class="btn btn-ghost news-cta" href="https://www.linkedin.com/company/mamasbrain-solutions/" target="_blank" rel="noopener">Follow on LinkedIn</a>
-  </div>
-</section>
+  </section>
 
-<footer id="contact">
-  <div class="wrap">
-    <span class="kicker" style="color:var(--teal)">Get in touch</span>
-    <h2>Build a workflow twin with us</h2>
-    <p class="lead">If you work in wealth or advisory, or you care about AI that grows human judgment instead of replacing it, we would love to talk.</p>
-    <a class="btn btn-teal" href="mailto:sanchis@kth.se">sanchis@kth.se</a>
-    <div class="foot-bottom">
-      <span>© 2026 MB Solutions · Mama's Brain · Stockholm</span>
-      <span><a href="https://www.linkedin.com/company/mamasbrain-solutions/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:sanchis@kth.se">Email</a></span>
+  <section id="thesis">
+    <div class="wrap">
+      <div class="intro reveal">
+        <span class="label">Thesis</span>
+        <div>
+          <h2>Your knowledge should not have to <em>leave home</em> to be useful.</h2>
+          <p class="lead">Today, using AI in expert work means sending your data, drafts and know-how to someone else's model. We think experts and companies should be able to run that intelligence themselves, on their own terms.</p>
+        </div>
+      </div>
+      <ul class="points reveal">
+        <li>
+          <span class="k">01 · Models</span>
+          <div><h3>Local models <span class="status">In development</span></h3><p>Models that run where your data lives and are tuned to your field, so what you know stays yours.</p></div>
+        </li>
+        <li>
+          <span class="k">02 · Software</span>
+          <div><h3>Native software</h3><p>Tools designed for those models from the start: typed, checkable operations instead of prompts that produce pictures. An equation stays an equation; a chart keeps its data.</p></div>
+        </li>
+        <li>
+          <span class="k">03 · Judgment</span>
+          <div><h3>The expert decides</h3><p>Every change is visible, revisioned and reversible. The machine proposes; the person who has to defend the result has the last word.</p></div>
+        </li>
+        <li>
+          <span class="k">04 · Craft</span>
+          <div><h3>Respect the artisans</h3><p>Every field has people who know when a model can be trusted. We encode their rules so agents follow them; we do not replace their judgment or hide it.</p></div>
+        </li>
+      </ul>
+      <div class="road reveal" aria-label="Roadmap">
+        <div><span class="label">Today</span><b>Frontier assistants</b><p>slAIdes works with the assistant you already use, through MCP.</p></div>
+        <div><span class="label">Next</span><b>Smaller open models</b><p>The same software, running on models you can host.</p></div>
+        <div><span class="label">Then</span><b>Your own model</b><p>Tuned on your data, on your machines. The software is built for it.</p></div>
+      </div>
     </div>
+  </section>
+
+  <section id="slaides">
+    <div class="wrap">
+      <div class="intro reveal">
+        <span class="label">First product · Live</span>
+        <div>
+          <img src="assets/mb/slaides-logo.png" alt="slAIdes" style="height:44px;width:auto;margin-bottom:22px">
+          <h2>Technical talks where <em>LaTeX stays LaTeX.</em></h2>
+          <p class="lead">Equations, charts, tables and figures stay native objects. The AI assistant is built in: ask it to draft, restyle or fix the talk, and it works through the same checked operations you use. Every change is a revision you can inspect and undo.</p>
+          <ul class="feature-list">
+            <li><b>Live equations.</b> Edit the LaTeX, the slide follows.</li>
+            <li><b>Charts keep their data.</b> Fix the number, not the picture.</li>
+            <li><b>Tables do the maths.</b> SUM, AVERAGE, MIN, MAX.</li>
+            <li><b>Assistant inside.</b> miniME turns a paper into an editable talk.</li>
+            <li><b>Undo one element.</b> Not the whole file.</li>
+            <li><b>Exports.</b> PDF, PPTX and PNG.</li>
+          </ul>
+          <p class="price">Free desktop app on your own machine · slaides.app in the browser, $1.99 per month</p>
+          <div class="actions"><a class="btn solid" href="https://slaides.app" target="_blank" rel="noopener">Open slaides.app <span class="arr">→</span></a></div>
+        </div>
+      </div>
+      <div class="video reveal">
+        <video src="assets/mb/slaides-minime-demo.mp4" poster="assets/mb/slaides-demo-poster.jpg" controls muted playsinline preload="none" aria-label="Screen recording: miniME turns a paper into a conference talk in slAIdes"></video>
+      </div>
+      <div class="shots reveal">
+        <figure><img src="assets/mb/fig-equations.jpg" alt="Equation editor with LaTeX source next to the slide" loading="lazy" width="1200" height="750"><figcaption><b>Live equations.</b> Click one, edit the LaTeX, the slide follows.</figcaption></figure>
+        <figure><img src="assets/mb/fig-table.jpg" alt="Table with formulas whose totals update" loading="lazy" width="1200" height="750"><figcaption><b>Tables that do the maths.</b> Totals update themselves.</figcaption></figure>
+        <figure><img src="assets/mb/fig-history.jpg" alt="Element history comparing then and now for one equation" loading="lazy" width="1200" height="750"><figcaption><b>Undo one element.</b> Compare then and now.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="easyplotter">
+    <div class="wrap">
+      <div class="intro reveal">
+        <span class="label">Second product · Desktop app</span>
+        <div>
+          <h2>EasyPlotter: <em>figures you can rerun.</em></h2>
+          <p class="lead">The AI assistant is built in: ask in plain language and it builds the analysis as a chain of typed nodes in front of you, which you can see, edit and rerun. A free desktop app that reads your simulation and lab data where they live, exports publication figures, and sends charts to slAIdes with the data still attached.</p>
+        </div>
+      </div>
+      <div class="chain reveal">
+        <div class="step"><span class="n">01 · DATA</span><h3>Your files</h3><p><code>VTK</code> <code>HDF5</code> <code>CSV</code> <code>NumPy</code> <code>Excel</code>, read where they live.</p></div>
+        <div class="step"><span class="n">02 · RECIPE</span><h3>Typed commands</h3><p>Every step of the figure is recorded and can be rerun on new data.</p></div>
+        <div class="step"><span class="n">03 · FIGURE</span><h3>Publication output</h3><p>PNG, or the matplotlib and pgfplots code behind it.</p></div>
+        <div class="step"><span class="n">04 · SLIDE</span><h3>Native chart in slAIdes</h3><p>Pasted with its data, so the talk and the paper never drift apart.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tailrace">
+    <div class="wrap">
+      <div class="intro reveal">
+        <span class="label">Applied · Energy · Prototype</span>
+        <div>
+          <h2>Tailrace: <em>where can a river turbine go?</em></h2>
+          <p class="lead">Built at the Norrsken Fixathon 2026 for SeaPattern's challenge: which hydropower tailwaters are deep and fast enough for hydrokinetic turbines, without a new dam. Open data feeds a hydraulic model with 100,000 Monte Carlo draws; every site gets a probability of being suitable and the one measurement that would settle it.</p>
+        </div>
+      </div>
+      <div class="chain reveal">
+        <div class="step"><span class="n">01 · DESIGN</span><h3>Experts write the rules</h3><p>Manning flow, the SeaPattern criteria (<code>h ≥ 5 m</code> at Q95, <code>U &gt; 1.3 m/s</code>) and the data rules.</p></div>
+        <div class="step"><span class="n">02 · RUN</span><h3>Agents drive them</h3><p>Research agents search permits and reports; a separate verifier checks each claim first.</p></div>
+        <div class="step"><span class="n">03 · CERTIFY</span><h3>A trail for every result</h3><p>A hash-chained ledger ties each number to its data and code.</p></div>
+        <div class="step"><span class="n">04 · VERIFY</span><h3>The expert decides</h3><p><code>P(suitable)</code>, stated assumptions and the next measurement.</p></div>
+      </div>
+      <div class="stats reveal">
+        <div><b>107</b><span>Swedish plants screened</span></div>
+        <div><b>30</b><span>run through the hydraulic model</span></div>
+        <div><b>8</b><span>worth a field day</span></div>
+        <div><b>0</b><span>confirmed yet, and we say so</span></div>
+      </div>
+      <figure class="wide reveal">
+        <img src="assets/mb/tailrace-olidan.jpg" alt="Olidan: P(suitable) from open data only, after the agent found documented water levels, and with a planned fairway depth" loading="lazy" width="1600" height="985">
+        <figcaption><b>Olidan.</b> Open data alone: 8 %. A research agent found the regulated water levels in a public lock permit; logged with its source, the estimate rose to 38 %, uncertain. The third bar uses a planned fairway depth and is an illustration only.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="intro reveal">
+        <span class="label">News · December 2026</span>
+        <div>
+          <h2>Norrsken Fixathon: <em>building Tailrace.</em></h2>
+          <p class="lead">At the Norrsken Fixathon in Stockholm we took the energy track's hydrokinetic challenge from SeaPattern: which existing hydropower tailwaters could host a river turbine? We built Tailrace on our own tools: the hydraulic model and agents behind it, EasyPlotter's assistant to build the analysis live, and slAIdes for the pitch.</p>
+        </div>
+      </div>
+      <div class="news-grid reveal">
+        <figure class="photo"><img src="assets/mb/norrsken-team.jpg" alt="The Mama's Brain team at the Norrsken Fixathon in Stockholm" loading="lazy" width="1100" height="1100"><figcaption>The team at Norrsken House, Stockholm.</figcaption></figure>
+        <div class="news-text">
+          <h3>What we showed</h3>
+          <ul class="results">
+            <li><b>107</b> Swedish plants through the first screen; <b>30</b> through the hydraulic model.</li>
+            <li><b>7</b> uncertain from open data alone, <b>22</b> ruled out from the desk, <b>0</b> confirmed: we say what the data cannot settle.</li>
+            <li>For each uncertain site, the one field measurement that removes the most uncertainty: mostly a day of echo sounding.</li>
+            <li>A research agent found the regulated water levels for Olidan in a public lock permit; a verifier checked the claim before it entered the ledger. Olidan moved from 8 % to uncertain, the <b>8th</b> site worth a field day.</li>
+          </ul>
+          <h3 style="margin-top:22px">The demo</h3>
+          <p>One plain-language message to EasyPlotter's assistant builds the screening as editable nodes: a map of every plant, the ranking, and a deep dive into the top site.</p>
+        </div>
+      </div>
+      <div class="video reveal">
+        <iframe src="https://drive.google.com/file/d/11sZGtdTK2Ift2dwfcmHhi0KCzdlVR8z_/preview" title="Tailrace demo video from the Norrsken Fixathon" allow="autoplay; fullscreen" loading="lazy"></iframe>
+      </div>
+      <div class="shots two reveal">
+        <figure><img src="assets/mb/tailrace-map.jpg" alt="Map of the 30 Swedish sites run through the hydraulic model, coloured by P(suitable)" loading="lazy" width="1018" height="1400"><figcaption><b>The map.</b> 30 sites through the hydraulic model, coloured by P(suitable).</figcaption></figure>
+        <figure><img src="assets/mb/tailrace-ranking.jpg" alt="Ranking of the 30 sites by P(suitable) with the measurement to take first" loading="lazy" width="1400" height="1090"><figcaption><b>Which sites to measure first.</b> Open data only; the next measurement for each uncertain site.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="writing">
+    <div class="wrap substack">
+      <div class="reveal">
+        <span class="label">Writing</span>
+        <h2 style="margin-top:18px">Mama's Brain on <em>Substack.</em></h2>
+        <p class="lead" style="margin-top:20px">Essays on expertise, AI and sovereignty: what the machine gets right, what it gets wrong, and how to design for the expert who has to defend the result.</p>
+        <div class="posts">
+          <a href="https://mamasbrain8.substack.com/p/saturns-children-why-security-and" target="_blank" rel="noopener"><span class="when">Nov 2026</span><div><h3>Saturn's Children: why security and local models are the key</h3><p>The remora, the octopus and Metis.</p></div></a>
+          <a href="https://mamasbrain8.substack.com/p/vision-mission-and-values" target="_blank" rel="noopener"><span class="when">Oct 2026</span><div><h3>Vision, mission and values</h3><p>Coherent and sustainable workflows that mix machines and humans.</p></div></a>
+          <a href="https://mamasbrain8.substack.com/p/the-illusion-of-optimization" target="_blank" rel="noopener"><span class="when">Oct 2026</span><div><h3>The Illusion of Optimization</h3><p>The lake, the watershed, the wave.</p></div></a>
+        </div>
+      </div>
+      <iframe class="reveal" src="https://mamasbrain8.substack.com/embed" title="Subscribe to Mama's Brain on Substack" loading="lazy" frameborder="0" scrolling="no"></iframe>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <div class="intro reveal">
+        <span class="label">Team</span>
+        <div>
+          <h2>Researchers at <em>KTH, Stockholm.</em></h2>
+          <p class="lead">We build the tools we needed for our own research in fluid mechanics and AI. Bootstrapped, and honest about being early: slAIdes and EasyPlotter are live with their assistants built in; Tailrace and the local models are in development.</p>
+        </div>
+      </div>
+      <div class="team reveal">
+        <div class="person">
+          <img src="assets/mb/team-ms.jpg" alt="Mama's Brain mark with the initials MS on a music staff" width="600" height="600" loading="lazy">
+          <h3><a href="https://marcialsanchis-agudo.github.io/" style="border:0">Marcial Sanchis Agudo</a></h3>
+          <p>Co-founder · PhD researcher, KTH FLOW</p>
+        </div>
+        <div class="person">
+          <img src="assets/mb/team-fd.jpg" alt="Mama's Brain mark with the initials FD on a music staff" width="600" height="600" loading="lazy">
+          <h3>Francesco Mario D'Afiero</h3>
+          <p>Co-founder · PhD researcher, KTH</p>
+        </div>
+        <div class="person">
+          <div class="initials" aria-hidden="true">FJ</div>
+          <h3>Filip Johanson</h3>
+          <p>Master's student, KTH · Tailrace data pipeline (plants, flow and river geometry) and AgentPortfolio customer validation</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="wrap reveal">
+      <span class="label warm">Get in touch</span>
+      <h2>Pilots, research groups and <em class="grad">collaborations.</em></h2>
+      <p>If your team presents technical work, runs expert workflows that agents could help with, or has knowledge that should not leave the building, we would like to hear from you.</p>
+      <div class="actions">
+        <a class="btn grad-btn" href="mailto:msanchisagudo@gmail.com">msanchisagudo@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/company/mamasbrain-solutions/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/mb/mama-s-brain-wordmark-cream.svg" alt="Mama's Brain" width="59" height="30">
+    <nav aria-label="Footer">
+      <a href="https://slaides.app" target="_blank" rel="noopener">slaides.app</a>
+      <a href="https://mamasbrain8.substack.com" target="_blank" rel="noopener">Substack</a>
+      <a href="https://www.linkedin.com/company/mamasbrain-solutions/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:msanchisagudo@gmail.com">Contact</a>
+    </nav>
+    <span>© 2026 Mama's Brain · Stockholm</span>
   </div>
 </footer>
 
+<script src="site.js?v=2" defer></script>
 </body>
 </html>
